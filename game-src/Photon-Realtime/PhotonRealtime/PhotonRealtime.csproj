@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{01342175-5B90-4D08-AADB-CB2CF6108D6E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Photon.Realtime</RootNamespace>
+    <AssemblyName>PhotonRealtime</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="netstandard">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\netstandard.dll</HintPath>
+    </Reference>
+    <Reference Include="Photon3Unity3D">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\Photon3Unity3D.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ActorProperties.cs" />
+    <Compile Include="AppSettings.cs" />
+    <Compile Include="AuthenticationValues.cs" />
+    <Compile Include="AuthModeOption.cs" />
+    <Compile Include="ClientAppType.cs" />
+    <Compile Include="ClientState.cs" />
+    <Compile Include="ConnectionCallbacksContainer.cs" />
+    <Compile Include="ConnectionHandler.cs" />
+    <Compile Include="CustomAuthenticationType.cs" />
+    <Compile Include="CustomTypesUnity.cs" />
+    <Compile Include="DisconnectCause.cs" />
+    <Compile Include="EncryptionMode.cs" />
+    <Compile Include="EnterRoomParams.cs" />
+    <Compile Include="ErrorCode.cs" />
+    <Compile Include="ErrorInfo.cs" />
+    <Compile Include="ErrorInfoCallbacksContainer.cs" />
+    <Compile Include="EventCaching.cs" />
+    <Compile Include="EventCode.cs" />
+    <Compile Include="Extensions.cs" />
+    <Compile Include="FindFriendsOptions.cs" />
+    <Compile Include="FriendInfo.cs" />
+    <Compile Include="GamePropertyKey.cs" />
+    <Compile Include="IConnectionCallbacks.cs" />
+    <Compile Include="IErrorInfoCallback.cs" />
+    <Compile Include="IInRoomCallbacks.cs" />
+    <Compile Include="ILobbyCallbacks.cs" />
+    <Compile Include="IMatchmakingCallbacks.cs" />
+    <Compile Include="InRoomCallbacksContainer.cs" />
+    <Compile Include="IOnEventCallback.cs" />
+    <Compile Include="IWebRpcCallback.cs" />
+    <Compile Include="JoinMode.cs" />
+    <Compile Include="JoinType.cs" />
+    <Compile Include="LoadBalancingClient.cs" />
+    <Compile Include="LoadBalancingPeer.cs" />
+    <Compile Include="LobbyCallbacksContainer.cs" />
+    <Compile Include="LobbyType.cs" />
+    <Compile Include="MatchMakingCallbacksContainer.cs" />
+    <Compile Include="MatchmakingMode.cs" />
+    <Compile Include="OperationCode.cs" />
+    <Compile Include="OpJoinRandomRoomParams.cs" />
+    <Compile Include="ParameterCode.cs" />
+    <Compile Include="PhotonPing.cs" />
+    <Compile Include="PhotonPortDefinition.cs" />
+    <Compile Include="PingMono.cs" />
+    <Compile Include="Player.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PropertyTypeFlag.cs" />
+    <Compile Include="RaiseEventOptions.cs" />
+    <Compile Include="ReceiverGroup.cs" />
+    <Compile Include="Region.cs" />
+    <Compile Include="RegionHandler.cs" />
+    <Compile Include="RegionPinger.cs" />
+    <Compile Include="Room.cs" />
+    <Compile Include="RoomInfo.cs" />
+    <Compile Include="RoomOptionBit.cs" />
+    <Compile Include="RoomOptions.cs" />
+    <Compile Include="ServerConnection.cs" />
+    <Compile Include="SupportLogger.cs" />
+    <Compile Include="TypedLobby.cs" />
+    <Compile Include="TypedLobbyInfo.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="WebFlags.cs" />
+    <Compile Include="WebRpcCallbacksContainer.cs" />
+    <Compile Include="WebRpcResponse.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

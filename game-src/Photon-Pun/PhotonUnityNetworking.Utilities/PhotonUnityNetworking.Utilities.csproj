@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5329959A-4AD9-4FF6-94BE-977CAB60F359}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Photon.Pun.UtilityScripts</RootNamespace>
+    <AssemblyName>PhotonUnityNetworking.Utilities</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="netstandard">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\netstandard.dll</HintPath>
+    </Reference>
+    <Reference Include="Photon3Unity3D">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\Photon3Unity3D.dll</HintPath>
+    </Reference>
+    <Reference Include="PhotonRealtime">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\PhotonRealtime.dll</HintPath>
+    </Reference>
+    <Reference Include="PhotonUnityNetworking">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\PhotonUnityNetworking.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.IMGUIModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.PhysicsModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>C:\Program Files (x86)\Steam\steamapps\common\Gorilla Tag\Gorilla Tag_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ButtonInsideScrollList.cs" />
+    <Compile Include="ByteComparer.cs" />
+    <Compile Include="CellTree.cs" />
+    <Compile Include="CellTreeNode.cs" />
+    <Compile Include="ConnectAndJoinRandom.cs" />
+    <Compile Include="CountdownTimer.cs" />
+    <Compile Include="CullArea.cs" />
+    <Compile Include="CullingHandler.cs" />
+    <Compile Include="EventSystemSpawner.cs" />
+    <Compile Include="GraphicToggleIsOnTransition.cs" />
+    <Compile Include="IPunTurnManagerCallbacks.cs" />
+    <Compile Include="MoveByKeys.cs" />
+    <Compile Include="OnClickDestroy.cs" />
+    <Compile Include="OnClickInstantiate.cs" />
+    <Compile Include="OnClickRpc.cs" />
+    <Compile Include="OnEscapeQuit.cs" />
+    <Compile Include="OnJoinedInstantiate.cs" />
+    <Compile Include="OnPointerOverTooltip.cs" />
+    <Compile Include="OnStartDelete.cs" />
+    <Compile Include="PhotonLagSimulationGui.cs" />
+    <Compile Include="PhotonStatsGui.cs" />
+    <Compile Include="PhotonTeam.cs" />
+    <Compile Include="PhotonTeamExtensions.cs" />
+    <Compile Include="PhotonTeamsManager.cs" />
+    <Compile Include="PlayerNumbering.cs" />
+    <Compile Include="PlayerNumberingExtensions.cs" />
+    <Compile Include="PointedAtGameObjectInfo.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PunPlayerScores.cs" />
+    <Compile Include="PunTeams.cs" />
+    <Compile Include="PunTurnManager.cs" />
+    <Compile Include="ScoreExtensions.cs" />
+    <Compile Include="SmoothSyncMovement.cs" />
+    <Compile Include="StatesGui.cs" />
+    <Compile Include="TabViewManager.cs" />
+    <Compile Include="TeamExtensions.cs" />
+    <Compile Include="TextButtonTransition.cs" />
+    <Compile Include="TextToggleIsOnTransition.cs" />
+    <Compile Include="TurnExtensions.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

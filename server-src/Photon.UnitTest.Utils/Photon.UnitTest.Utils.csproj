@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\build\include\TestPhotonProject.csproj.include" />
+  <Import Project="..\..\build\include\MinimalPhotonDependency.csproj.include" />
+  <Import Project="..\..\build\include\PhotonSocketServer.UnitTesting.csproj.include" />
+  <Import Project="..\..\build\include\ClientLibDependency.csproj.include" />
+
+
+  <PropertyGroup>
+    <RootNamespace>Photon.UnitTest.Utils</RootNamespace>
+    <OutputType>Library</OutputType>
+    <CopyLocalLockFileAssemblies>True</CopyLocalLockFileAssemblies>
+    <IsPackable>false</IsPackable>
+    <IsPublishable>false</IsPublishable>
+    <Configurations>Debug;Release</Configurations>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.5.0">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="NUnit" Version="3.13.3" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.6.3" />
+  </ItemGroup>
+</Project>

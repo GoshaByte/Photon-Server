@@ -1,0 +1,12 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <Import Project="..\..\build\include\PhotonProject.csproj.include" />
+  
+  <PropertyGroup>
+    <AssemblyName>Photon.Plugins.Common</AssemblyName>
+    <RootNamespace>Photon.Plugins.Common</RootNamespace>
+    <OutputType>Library</OutputType>
+    <Configurations>Debug;Release</Configurations>
+  </PropertyGroup>
+
+</Project>

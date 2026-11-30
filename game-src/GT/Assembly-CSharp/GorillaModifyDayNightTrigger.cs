@@ -1,0 +1,33 @@
+﻿using System;
+
+public class GorillaModifyDayNightTrigger : GorillaTriggerBox
+{
+	public override void OnBoxTriggered()
+	{
+		base.OnBoxTriggered();
+		if (this.clearModifiedTime)
+		{
+			BetterDayNightManager.instance.currentSetting = TimeSettings.Normal;
+		}
+		else
+		{
+			int num = this.timeOfDayIndex % BetterDayNightManager.instance.timeOfDayRange.Length;
+			BetterDayNightManager.instance.SetTimeOfDay(num, false);
+			BetterDayNightManager.instance.SetOverrideIndex(num);
+		}
+		if (this.setFixedWeather)
+		{
+			BetterDayNightManager.instance.SetFixedWeather(this.fixedWeather, false);
+			return;
+		}
+		BetterDayNightManager.instance.ClearFixedWeather(false);
+	}
+
+	public bool clearModifiedTime;
+
+	public int timeOfDayIndex;
+
+	public bool setFixedWeather;
+
+	public BetterDayNightManager.WeatherType fixedWeather;
+}
